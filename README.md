@@ -1,6 +1,6 @@
 ### Brandt Holmes
 
-I make complex technology usable: products, developer docs, launches, and AI agent systems.
+I build the systems that help small teams do more.
 
 I work in product marketing at [Chia Network](https://github.com/Chia-Network). I lead launch positioning, maintain Chia's [developer documentation](https://docs.chia.net) and [Chialisp site](https://chialisp.com), host most of Chia's livestreams, and build AI agent systems.
 
