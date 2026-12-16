@@ -2,7 +2,7 @@
 
 I build the systems that help small teams do more.
 
-I work in product marketing at [Chia Network](https://github.com/Chia-Network). I lead launch positioning, maintain Chia's [developer documentation](https://docs.chia.net) and [Chialisp site](https://chialisp.com), host most of Chia's livestreams, and build AI agent systems.
+I am a Senior Product Manager at [Chia Network](https://github.com/Chia-Network). I lead launch positioning, maintain Chia's [developer documentation](https://docs.chia.net) and [Chialisp site](https://chialisp.com), host most of Chia's livestreams, and build AI agent systems.
 
 - **[300+ merged pull requests](https://github.com/search?q=org%3AChia-Network+author%3Abrandtholmes+is%3Apr+is%3Amerged&type=pullrequests)** to Chia Network's public repositories, most of them to the developer docs, and **[500+ pull requests by others reviewed](https://github.com/search?q=org%3AChia-Network+reviewed-by%3Abrandtholmes+-author%3Abrandtholmes+is%3Apr&type=pullrequests)**
 - **From about 2 weeks to a couple of hours:** documentation review time after I built agents that run the docs' examples and compare the output with what the docs say
